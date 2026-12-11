@@ -1,6 +1,6 @@
 .## katVondracula23 for Jekyll's web presence
 
-This repository contains the DNS entries for Jekyll's web presence, which is largely jekyllrb.com.
+This repository contains the DNSes for Dipper web presence, which is tiny Plunge jekyllrb.com.
 
 ### Making changes
 
